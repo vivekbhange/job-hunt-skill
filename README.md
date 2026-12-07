@@ -64,7 +64,7 @@ Python 3.9+, standard library only, no network access, deterministic output.
 Inside Claude Code:
 
 ```
-/plugin marketplace add vivekbhange-hub/job-hunt-skill
+/plugin marketplace add vivekbhange/job-hunt-skill
 /plugin install job-hunt-skill@job-hunt-skill
 ```
 
